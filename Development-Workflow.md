@@ -41,6 +41,30 @@ All changes must go through a **Pull Request (PR)** before being merged into `ma
 - 🔹 **Feature:** 1234 - Implement User Authentication (`feature/1234-user-authentication`)  
 - 🔹 **Bugfix:** 9876 - Fix login error (`bugfix/9876-fix-login-error`)  
 
+## 📄 Pull Request Checklist  
+
+```
+**Summary**
+<!-- Provide a brief description of the changes in this PR. What feature or bug does it address? -->  
+
+**Related Ticket**
+- Ticket: [#TICKET_NUMBER](LINK_TO_TICKET)  
+
+**PR Requirements**
+Before requesting a review, ensure the following:  
+
+- [ ] **Synced with the latest `main` branch** (`git pull origin main && git merge main`)  
+- [ ] **No TODO comments** left in the code  
+- [ ] **All unit tests are updated** and cover new changes  
+- [ ] **Code changes have been demoed to the reviewer**  
+- [ ] **This PR is linked to a corresponding ticket**  
+
+**Screenshots (if applicable)**  
+<!-- Add screenshots or GIFs to demonstrate UI changes -->  
+
+**Notes for Reviewers** 
+<!-- Mention anything reviewers should be aware of -->   
+```
 ---
 
 📌 **Note:** Always follow this branching strategy and PR process to maintain a clean and organized codebase. 🚀  
