@@ -24,6 +24,30 @@ bugfix/{ticket number}-{short-bug-description}
 - `bugfix/9876-fix-login-error`  
 - `bugfix/5432-fix-task-status-update`  
 
+##  💬 Commit Message Format
+All commits must follow the standardized format: 
+
+`{id}: {Message}`
+
+### **Rules:**  
+- `{id}`: The ticket number related to the change.  
+- `{Message}`: A short, descriptive summary of the change.  
+- The message should be concise but informative.  
+
+### **Examples:**  
+
+✅ **Valid commits:**  
+- `1023: Add User Registration API`  
+- `1056: Fix Null Reference Exception In Auth Service`  
+- `1078: Update Unit Tests For User Controller`  
+- `1099: Refactor Database Migration Scripts`  
+- `1120: Optimize Performance In Dashboard`  
+
+❌ **Invalid commits:**  
+- `1023 - Add user registration API` (wrong separator)  
+- `#1056: fixed issue` (incorrect casing & unnecessary `#`)  
+- `update database schema` (missing ticket ID)  
+- `1023:Add User Registration API` (missing space after `:`)
 ---
 
 # 🔄 Pull Request (PR) Workflow  
