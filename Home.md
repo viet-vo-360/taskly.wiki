@@ -1,6 +1,6 @@
 Welcome to the Taskly wiki! :coffee:
 
-## :star: Overview
+## ⭐ Overview
 **Taskly** is a simple task management web application designed to help users create, track, and manage their tasks efficiently. This project is built with modern web technologies and serves as a learning platform for working with both frontend and backend development.
 
 ```
@@ -17,7 +17,7 @@ Welcome to the Taskly wiki! :coffee:
                    \__\/         \__\/         \__\|         \__\/              
 ```
 
-## :rocket: Tech Stack  
+## 🚀 Tech Stack  
 ### Frontend
 - HTML, CSS, JavaScript  
 - [SCSS (Sass)](https://sass-lang.com/) for styling
