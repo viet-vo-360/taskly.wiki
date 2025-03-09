@@ -1,10 +1,8 @@
-# 🚀 Development Workflow  
-
-## 🌿 Branching Strategy  
+# 🌿 Branching Strategy  
 
 We follow a structured **Git branching strategy** to ensure code quality and maintainability. The `main` branch is the **primary** branch, and all feature development or bug fixes must be done in separate branches before merging via Pull Requests.  
 
-### 🛠 Feature Development  
+## 🛠 Feature Development  
 When developing a new feature, create a branch from `main` using the following naming convention:  
 
 ```
@@ -15,7 +13,7 @@ feature/{ticket number}-{short-feature-name}
 - `feature/1234-user-authentication`  
 - `feature/5678-task-dashboard`  
 
-### 🐞 Bug Fixes  
+## 🐞 Bug Fixes  
 When fixing a bug, create a branch from `main` using the following naming convention:  
 
 ```
@@ -28,7 +26,7 @@ bugfix/{ticket number}-{short-bug-description}
 
 ---
 
-## 🔄 Pull Request (PR) Workflow  
+# 🔄 Pull Request (PR) Workflow  
 
 All changes must go through a **Pull Request (PR)** before being merged into `main`. The process is as follows:  
 
