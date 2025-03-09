@@ -1,10 +1,8 @@
-# 🎟️ Ticket Workflow  
-
 All features and bug fixes must go through **tickets**, which are created in the **Task Issues** section of the project. This ensures proper tracking, organization, and accountability in development.  
 
 ---
 
-## 📌 Ticket Types  
+# 📌 Ticket Types  
 
 There are **two types of tickets**:  
 
@@ -13,7 +11,7 @@ There are **two types of tickets**:
 
 ---
 
-## 🔄 Ticket Lifecycle  
+# 🔄 Ticket Lifecycle  
 
 Each ticket moves through different **statuses** during development:  
 
@@ -24,21 +22,21 @@ Each ticket moves through different **statuses** during development:
 
 ---
 
-## 🎯 Acceptance Criteria (AC)  
+# 🎯 Acceptance Criteria (AC)  
 
 Each ticket must include **Acceptance Criteria (AC)** to define when the work is considered **Done**.  
 
-### **📌 What is Acceptance Criteria?**  
+## **📌 What is Acceptance Criteria?**  
 Acceptance Criteria are specific, clear conditions that must be met for the feature or bug fix to be considered complete. They help ensure quality, reduce ambiguity, and provide clear guidelines for testing.  
 
-### **✅ Example of AC for a Feature Ticket**  
+## **✅ Example of AC for a Feature Ticket**  
 **Ticket:** `feature/1234-user-authentication`  
 **Acceptance Criteria:**  
 - [ ] Users must be able to sign up using an email and password.  
 - [ ] Passwords must be encrypted using industry standards.  
 - [ ] Users should receive a confirmation email upon registration.  
 
-### **✅ Example of AC for a Bugfix Ticket**  
+## **✅ Example of AC for a Bugfix Ticket**  
 **Ticket:** `bugfix/9876-fix-login-error`  
 **Acceptance Criteria:**  
 - [ ] Users should not see a 500 error when logging in.  
@@ -47,7 +45,7 @@ Acceptance Criteria are specific, clear conditions that must be met for the feat
 
 ---
 
-## 🔗 Related Workflows  
+# 🔗 Related Workflows  
 
 - [🚀 Development Workflow](./Development-Workflow)  
 
