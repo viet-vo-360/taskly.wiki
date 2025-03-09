@@ -18,20 +18,20 @@ Welcome to the Taskly wiki! :coffee:
 ```
 
 ## 🚀 Tech Stack  
-### Frontend
+### ✔️ Frontend
 - HTML, CSS, JavaScript  
 - [SCSS (Sass)](https://sass-lang.com/) for styling
 - [JestJs](https://jestjs.io/) for javascript unit testing
 
-### Backend 
+### ✔️ Backend 
 - [.NET Core MVC](https://learn.microsoft.com/vi-vn/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-9.0&tabs=visual-studio)  
 - [.NET Core API](https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-9.0&tabs=visual-studio)  
 - [Xunit](https://xunit.net/) for unit testing
 
-### Database
+### ✔️ Database
 - [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server)  
 - [Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/)  
 - [Liquibase](https://www.liquibase.com/) for database migrations  
 
-### Messaging
+### ✔️ Messaging
 - [RabbitMQ](https://www.rabbitmq.com/)    
